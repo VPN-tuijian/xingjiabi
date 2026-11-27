@@ -68,36 +68,36 @@ IPLC、IEPL、中转和直连线路的价格不同，但“专线”不等于所
 
 | 机场 | 代表套餐 | 流量 | 设备 | 线路/协议 | 每 100GB 成本约 |
 | --- | ---: | ---: | --- | --- | ---: |
-| [iKuuu](https://aff.kitdude.com/ikuuu) | ¥12/月 | 300GB/月 | 5 台 | 国际标准、中转、IPLC | ¥4.00 |
-| [飞鸟云](https://aff.kitdude.com/feiniao) | ¥10/月 | 200GB/月 | 不限 | Hysteria2 | ¥5.00 |
-| [扬帆云](https://aff.kitdude.com/yangfan) | ¥49.99/月 | 700GB/月 | 6 台 | 全 IEPL | ¥7.14 |
-| [优信云](https://aff.kitdude.com/youxin) | ¥49.99/月 | 700GB/月 | 6 台 | IPLC | ¥7.14 |
-| [灯塔 CLOUD](https://aff.kitdude.com/dengta) | ¥119.99/季 | 400GB/月 | 本人设备不限 | 三线 IEPL | ¥10.00 |
-| [寰宇云](https://aff.kitdude.com/huanyu) | ¥18/月 | 150GB/月 | 不限 | 原生 IP、多地区节点 | ¥12.00 |
-| [疾风云](https://aff.kitdude.com/jifeng) | ¥49.99/月 | 350GB/月 | 5 台 | 中转、部分 IPLC | ¥14.28 |
-| [光年梯](https://aff.kitdude.com/guangnian) | ¥18/月 | 110GB/月 | 不限客户端 | IPLC | ¥16.36 |
-| [飞天猪](https://aff.kitdude.com/feizhu) | ¥20/月 | 120GB/月 | 不限 | 原生 IP、1 倍率 | ¥16.67 |
-| [全球云](https://aff.kitdude.com/quanqiu) | ¥20/月 | 120GB/月 | 不限 | BGP、Shadowsocks | ¥16.67 |
-| [BoostNet](https://aff.kitdude.com/boostnet) | ¥79/月 | 400GB/月 | 5 台 | 专线 | ¥19.75 |
-| [大哥云](https://aff.kitdude.com/dage) | ¥19.90/月 | 100GB/月 | 未注明 | Trojan | ¥19.90 |
-| [可可云](https://aff.kitdude.com/keke) | ¥20/月 | 100GB/月 | 2 台 | IEPL | ¥20.00 |
-| [边缘节点](https://aff.kitdude.com/bianyuan) | ¥25/月 | 120GB/月 | 不限 | 全 IPLC、1 倍率 | ¥20.83 |
-| [老猫云](https://aff.kitdude.com/laomao) | ¥45/季 | 50GB/月 | 未注明 | IEPL | ¥30.00 |
+| [iKuuu](https://aff.kitdude.com/ikuuu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥12/月 | 300GB/月 | 5 台 | 国际标准、中转、IPLC | ¥4.00 |
+| [飞鸟云](https://aff.kitdude.com/feiniao?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥10/月 | 200GB/月 | 不限 | Hysteria2 | ¥5.00 |
+| [扬帆云](https://aff.kitdude.com/yangfan?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥49.99/月 | 700GB/月 | 6 台 | 全 IEPL | ¥7.14 |
+| [优信云](https://aff.kitdude.com/youxin?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥49.99/月 | 700GB/月 | 6 台 | IPLC | ¥7.14 |
+| [灯塔 CLOUD](https://aff.kitdude.com/dengta?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥119.99/季 | 400GB/月 | 本人设备不限 | 三线 IEPL | ¥10.00 |
+| [寰宇云](https://aff.kitdude.com/huanyu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥18/月 | 150GB/月 | 不限 | 原生 IP、多地区节点 | ¥12.00 |
+| [疾风云](https://aff.kitdude.com/jifeng?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥49.99/月 | 350GB/月 | 5 台 | 中转、部分 IPLC | ¥14.28 |
+| [光年梯](https://aff.kitdude.com/guangnian?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥18/月 | 110GB/月 | 不限客户端 | IPLC | ¥16.36 |
+| [飞天猪](https://aff.kitdude.com/feizhu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥20/月 | 120GB/月 | 不限 | 原生 IP、1 倍率 | ¥16.67 |
+| [全球云](https://aff.kitdude.com/quanqiu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥20/月 | 120GB/月 | 不限 | BGP、Shadowsocks | ¥16.67 |
+| [BoostNet](https://aff.kitdude.com/boostnet?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥79/月 | 400GB/月 | 5 台 | 专线 | ¥19.75 |
+| [大哥云](https://aff.kitdude.com/dage?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥19.90/月 | 100GB/月 | 未注明 | Trojan | ¥19.90 |
+| [可可云](https://aff.kitdude.com/keke?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥20/月 | 100GB/月 | 2 台 | IEPL | ¥20.00 |
+| [边缘节点](https://aff.kitdude.com/bianyuan?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥25/月 | 120GB/月 | 不限 | 全 IPLC、1 倍率 | ¥20.83 |
+| [老猫云](https://aff.kitdude.com/laomao?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥45/季 | 50GB/月 | 未注明 | IEPL | ¥30.00 |
 
 ### 年付性价比机场对比
 
 | 机场 | 年付价格 | 每月流量 | 折合每月约 | 适合场景 |
 | --- | ---: | ---: | ---: | --- |
-| [飞鸟云](https://aff.kitdude.com/feiniao) | ¥12/年 | 50GB | ¥1.00 | 能自行配置、流量较少的用户 |
-| [寰宇云](https://aff.kitdude.com/huanyu) | ¥79/年 | 60GB | ¥6.58 | 日常轻量使用 |
-| [飞天猪](https://aff.kitdude.com/feizhu) | ¥84/年 | 50GB | ¥7.00 | 多设备轻量使用 |
-| [大哥云](https://aff.kitdude.com/dage) | ¥88/年 | 15GB | ¥7.33 | 流量需求很低 |
-| [光年梯](https://aff.kitdude.com/guangnian) | ¥89/年 | 50GB | ¥7.42 | 小流量 IPLC 需求 |
-| [全球云](https://aff.kitdude.com/quanqiu) | ¥99/年 | 59GB | ¥8.25 | Shadowsocks 轻量方案 |
-| [iKuuu](https://aff.kitdude.com/ikuuu) | ¥108/年 | 300GB | ¥9.00 | 多设备、大流量年付 |
-| [边缘节点](https://aff.kitdude.com/bianyuan) | ¥108/年 | 45GB | ¥9.00 | 小流量全 IPLC 方案 |
-| [可可云](https://aff.kitdude.com/keke) | ¥200/年 | 100GB | ¥16.67 | 2 台设备、IEPL 使用 |
-| [BoostNet](https://aff.kitdude.com/boostnet) | ¥200/年 | 20GB | ¥16.67 | 需要一键客户端的轻量用户 |
+| [飞鸟云](https://aff.kitdude.com/feiniao?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥12/年 | 50GB | ¥1.00 | 能自行配置、流量较少的用户 |
+| [寰宇云](https://aff.kitdude.com/huanyu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥79/年 | 60GB | ¥6.58 | 日常轻量使用 |
+| [飞天猪](https://aff.kitdude.com/feizhu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥84/年 | 50GB | ¥7.00 | 多设备轻量使用 |
+| [大哥云](https://aff.kitdude.com/dage?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥88/年 | 15GB | ¥7.33 | 流量需求很低 |
+| [光年梯](https://aff.kitdude.com/guangnian?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥89/年 | 50GB | ¥7.42 | 小流量 IPLC 需求 |
+| [全球云](https://aff.kitdude.com/quanqiu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥99/年 | 59GB | ¥8.25 | Shadowsocks 轻量方案 |
+| [iKuuu](https://aff.kitdude.com/ikuuu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥108/年 | 300GB | ¥9.00 | 多设备、大流量年付 |
+| [边缘节点](https://aff.kitdude.com/bianyuan?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥108/年 | 45GB | ¥9.00 | 小流量全 IPLC 方案 |
+| [可可云](https://aff.kitdude.com/keke?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥200/年 | 100GB | ¥16.67 | 2 台设备、IEPL 使用 |
+| [BoostNet](https://aff.kitdude.com/boostnet?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline) | ¥200/年 | 20GB | ¥16.67 | 需要一键客户端的轻量用户 |
 
 年付表中的“折合每月”只是总价除以 12，实际付款仍是一次性年付。价格很低不代表风险更低，应先确认客户端、线路和常用节点是否适合自己。
 
@@ -105,7 +105,7 @@ IPLC、IEPL、中转和直连线路的价格不同，但“专线”不等于所
 
 ### 1. 飞鸟云：¥10/月200GB，低预算大流量
 
-[进入飞鸟云](https://aff.kitdude.com/feiniao)
+[进入飞鸟云](https://aff.kitdude.com/feiniao?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 飞鸟云支持 Hysteria2，节点覆盖美国、日本、新加坡和台湾，不限制网速与设备数量。月付从 ¥10/200GB 起，年付最低 ¥12/年、每月50GB，还提供不限时流量包。
 
@@ -121,7 +121,7 @@ IPLC、IEPL、中转和直连线路的价格不同，但“专线”不等于所
 
 ### 2. iKuuu：¥12/月300GB，支持 5 台设备
 
-[进入 iKuuu](https://aff.kitdude.com/ikuuu)
+[进入 iKuuu](https://aff.kitdude.com/ikuuu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 iKuuu 专业版包含国际标准节点、国内中转节点和 IPLC 节点，支持 5 个在线客户端。¥1 可以体验 1 天，月付 ¥12/300GB，年付 ¥108、每 30 天获得300GB。
 
@@ -136,7 +136,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 3. 寰宇云：¥18/月150GB，可选不限时流量
 
-[进入寰宇云](https://aff.kitdude.com/huanyu)
+[进入寰宇云](https://aff.kitdude.com/huanyu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 寰宇云覆盖香港、台湾、新加坡、日本、美国等地区，支持原生 IP、流媒体和不限设备。月付 ¥18/150GB，年付 ¥79/每月60GB；需要备用机场时，可以选择 1TB 或 3TB 不限时流量。
 
@@ -150,7 +150,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 4. 飞天猪：¥84 年付，不限设备
 
-[进入飞天猪](https://aff.kitdude.com/feizhu)
+[进入飞天猪](https://aff.kitdude.com/feizhu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 飞天猪适合同时使用手机、电脑和平板的人。全部套餐不限客户端和设备，采用 1 倍流量，支持原生 IP、流媒体和常见 AI 服务。
 
@@ -164,7 +164,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 5. 全球云：¥20/月120GB，兼顾月付和备用
 
-[进入全球云](https://aff.kitdude.com/quanqiu)
+[进入全球云](https://aff.kitdude.com/quanqiu?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 全球云采用 Shadowsocks 和 BGP 优化线路，支持多设备、1 倍流量、流媒体和 AI 服务。既有 ¥20/月120GB，也有 ¥100/100GB、¥360/400GB 等不限时流量包。
 
@@ -174,13 +174,13 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 6. 光年梯：¥18/月110GB 的 IPLC 机场
 
-[进入光年梯](https://aff.kitdude.com/guangnian)
+[进入光年梯](https://aff.kitdude.com/guangnian?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 光年梯采用 IPLC、原生 IP，支持香港、台湾、日本、新加坡、马来西亚和美国等地区，客户端数量不限。月付 ¥18/110GB，年付 ¥89/每月50GB，适合预算有限但希望选择专线套餐的人。
 
 ### 7. 边缘节点：全 IPLC、1 倍流量和不限设备
 
-[进入边缘节点](https://aff.kitdude.com/bianyuan)
+[进入边缘节点](https://aff.kitdude.com/bianyuan?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 边缘节点覆盖香港、台湾、日本、新加坡、美国、韩国及多个小众地区，所有节点采用 1 倍流量，设备不限。最低 ¥15/月50GB，常规档 ¥25/月120GB。
 
@@ -188,7 +188,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 8. 老猫云：¥45/季，每月50GB 的 IEPL 套餐
 
-[进入老猫云](https://aff.kitdude.com/laomao)
+[进入老猫云](https://aff.kitdude.com/laomao?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 老猫云采用 IEPL，支持 Netflix、TVB、Hulu 和 UDP。最低套餐为 ¥45/季度、每月50GB，另有 ¥60/季每月100GB、¥90/季每月200GB。
 
@@ -196,7 +196,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 9. 大哥云：¥19.90/月100GB 的 Trojan 机场
 
-[进入大哥云](https://aff.kitdude.com/dage)
+[进入大哥云](https://aff.kitdude.com/dage?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 大哥云使用 Trojan 协议，月付 ¥19.90/100GB，另有 ¥29/月150GB和 ¥69/季每月200GB。年付 ¥199 可以获得每月300GB，适合已经确认线路可用、准备长期使用的人。
 
@@ -204,7 +204,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 10. 可可云：IEPL、多平台和明确设备数
 
-[进入可可云](https://aff.kitdude.com/keke)
+[进入可可云](https://aff.kitdude.com/keke?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 可可云采用 IEPL，支持多平台、流媒体和 AI 服务。¥20/月100GB限制2台设备，¥40/月300GB限制4台设备；设备规则比“不限设备”机场更清楚，也更需要提前计算自己的设备数量。
 
@@ -212,7 +212,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 11. 扬帆云：¥49.99/月700GB，全 IEPL
 
-[进入扬帆云](https://aff.kitdude.com/yangfan)
+[进入扬帆云](https://aff.kitdude.com/yangfan?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 扬帆云按线路和设备数分档。¥39.99/月400GB包含部分 IEPL，¥49.99/月700GB包含全 IEPL，旗舰档 ¥88.99/月提供1.2TB和8台设备。
 
@@ -220,7 +220,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 12. 优信云：¥49.99/月700GB，另有600GB不限时
 
-[进入优信云](https://aff.kitdude.com/youxin)
+[进入优信云](https://aff.kitdude.com/youxin?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 优信云月付从 ¥19.99/100GB 到 ¥88.99/1.2TB，200GB及以上档位包含 IPLC。¥49.99/月700GB限制6台设备，流量和设备数量适合家庭或重度视频用户。
 
@@ -228,7 +228,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 13. 灯塔 CLOUD：季度400GB和1TB档位
 
-[进入灯塔 CLOUD](https://aff.kitdude.com/dengta)
+[进入灯塔 CLOUD](https://aff.kitdude.com/dengta?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 灯塔 CLOUD 采用三线 IEPL，周期套餐从季度起购，本人设备不限。Pro 套餐 ¥119.99/季度、每月400GB；Ultra 套餐 ¥199.99/季度、每月1TB。
 
@@ -236,7 +236,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 14. 疾风云：350GB、600GB和1.2TB多设备档
 
-[进入疾风云](https://aff.kitdude.com/jifeng)
+[进入疾风云](https://aff.kitdude.com/jifeng?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 疾风云支持 Clash、SSR、V2Ray、中转和部分 IPLC。¥49.99/月350GB支持5台设备，¥79.99/月600GB支持8台，¥119.99/月1.2TB支持10台。
 
@@ -244,7 +244,7 @@ iKuuu 仅支持中国大陆地区，新疆用户不适用。付费套餐不能�
 
 ### 15. BoostNet：提供客户端的专线机场
 
-[进入 BoostNet](https://aff.kitdude.com/boostnet)
+[进入 BoostNet](https://aff.kitdude.com/boostnet?utm_source=github.com%2FVPN-tuijian%2Fxingjiabi&utm_content=article_inline)
 
 BoostNet 提供 Windows、macOS 和 Android 客户端，常规套餐支持5台设备。¥49/月200GB、¥79/月400GB、¥129/月1TB，适合愿意为客户端和使用便利支付一定溢价的新用户。
 
